@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>กำลังเข้าสู่ระบบสอบ | ข้อสอบ ตรวจอาคาร SPU</title>
+    <script>
+      (function () {
+        var base = "https://agents-theme-winston-asus.trycloudflare.com";
+        var params = new URLSearchParams(window.location.search);
+        var to = params.get("to");
+        var dest = to === "teacher" ? base + "/teacher" : base + "/";
+        window.location.replace(dest);
+      })();
+    </script>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f8fafc;
+        color: #0f172a;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        padding: 20px;
+      }
+      .card {
+        max-width: 420px;
+        width: 100%;
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 28px 24px;
+        text-align: center;
+        box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      }
+      h1 { font-size: 18px; margin: 0 0 8px; }
+      p { font-size: 14px; color: #475569; margin: 0 0 18px; }
+      a.btn {
+        display: inline-block;
+        padding: 12px 20px;
+        background: #e11d48;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .meta { margin-top: 16px; font-size: 12px; color: #94a3b8; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>ระบบสอบออนไลน์ — ข้อสอบ ตรวจอาคาร SPU</h1>
+      <p>กำลังพาคุณเข้าสู่หน้าสอบอัตโนมัติ...</p>
+      <a id="go-link" class="btn" href="https://agents-theme-winston-asus.trycloudflare.com/">เข้าสู่ระบบสอบ</a>
+      <div class="meta">อัปเดตล่าสุด: 12/12/2569 11:33:40</div>
+    </div>
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        if (params.get("to") === "teacher") {
+          document.getElementById("go-link").href = "https://agents-theme-winston-asus.trycloudflare.com/teacher";
+        }
+      })();
+    </script>
+  </body>
+</html>
